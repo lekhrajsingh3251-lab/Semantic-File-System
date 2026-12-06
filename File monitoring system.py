@@ -15,9 +15,11 @@ observer = Observer()
 handler  = MyHandler()
 observer.schedule(handler,path,recursive = True)
 observer.start()
+
 while True:
     cmd = input("> ")
     if cmd == "q":break
+
 observer.stop()
 observer.join()
 
